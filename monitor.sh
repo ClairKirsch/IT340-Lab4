@@ -1,5 +1,6 @@
 #!/bin/bash
 
-echo "DAILY MEMORY CHECK - $(date)" >> system_log.txt
-free -h | grep Mem >> system_log.txt
-echo "-----------------------------------------------------" >> system_log.txt
+echo "SYSTEM REPORT (Memory) - $(date)" >> /home/sysadmin/IT340-Lab4/system_log.txt
+free -h | grep Mem >> /home/sysadmin/IT340-Lab4/system_log.txt
+echo "-----------------------------------------------------" >> /home/sysadmin/IT340-Lab4/system_log.txt
+
